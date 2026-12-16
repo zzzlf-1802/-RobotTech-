@@ -24,7 +24,7 @@
 **摘要**：12月15日arXiv公布（12月15日提交）的Super Visual Mimic提出单阶段、基于模型的学习框架，直接训练图像条件的人形全身控制器：在复杂地形跑酷任务上不到2个GPU小时即超过训练41 GPU小时的PHP基线，单卡7小时即可得到一个可零样本跨多个物理仿真器迁移的通用感知控制器。
 **来源**：[arXiv:2612.23596](https://arxiv.org/abs/2612.23596)（项目页：https://supervisualmimic.github.io/）
 **发布时间**：2026-12-15
-**相关企业/机构**：Yilang Liu、Haoxiang You、Xihang Yu、Eric Yang Yu、Yandong Ji、Songyuan Zhang、Chuchu Fan、Ian Abraham（MIT等）
+**相关企业/机构**：Yilang Liu、Haoxiang You、Xihang Yu、Eric Yang Yu、Yandong Ji、Songyuan Zhang、Chuchu Fan、Ian Abraham（作者机构未在arXiv摘要页标注）
 **技术亮点**：
 - 方法结构：学习一个地形感知的可微世界模型，并让"特权信息运动跟踪器"与"视觉策略"共享同一电机解码器联合优化，从而把过去需要多阶段流水线的感知型全身控制压缩为单阶段训练——避开了常规做法中"先训教师、再蒸馏视觉学生"的多次训练开销。
 - 效率量化：在困难跑酷任务上训练<2 GPU小时即超过PHP基线（41 GPU小时）；单GPU训练7小时得到的通用控制器可执行多样化高动态全身动作，无需独立动作生成器即可自主选择并组合技能。
